@@ -49,7 +49,13 @@ class shushruthDemo extends StatelessWidget {
     return MaterialApp(
       home: Scaffold(
         appBar: AppBar(title: const Text("Shushruth Demo")),
-        body: Center(child: CounterWidget()),
+        body: Center(
+          child: CircleAvatar(
+            radius: 160,
+            backgroundColor: Colors.red,
+            child: Image.asset('assets/images/lion.jpeg'),
+          ),
+        ),
       ),
     );
   }
